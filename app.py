@@ -115,7 +115,7 @@ html, body, [class*="css"] {
     backdrop-filter: blur(10px);
 }
 .stChatInput textarea {
-    color: #f1f5f9 !important;
+    color: #64748b !important;
     font-family: 'Inter', sans-serif !important;
 }
 .stChatInput textarea::placeholder { color: #64748b !important; }
