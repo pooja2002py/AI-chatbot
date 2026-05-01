@@ -1,0 +1,25 @@
+pip install transformers
+pip install torch
+pip install streamlit
+pip install scikit-learn
+pip install numpy
+pip install sentence-transformers
+
+
+
+
+
+
+# user_input = st.text_input("You:")
+
+# if user_input:
+    
+#     user_embedding = get_embedding(user_input)
+
+#     similarity = cosine_similarity(user_embedding, question_embeddings)
+
+#     best_match_index = similarity.argmax()
+
+#     response = qa_pairs[questions[best_match_index]]
+
+#     st.write("Bot:", response)
