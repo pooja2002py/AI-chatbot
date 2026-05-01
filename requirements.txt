@@ -1,12 +1,14 @@
-pip install transformers
-pip install torch
-pip install streamlit
-pip install scikit-learn
-pip install numpy
-pip install sentence-transformers
-
-
-
+streamlit
+PyPDF2
+langchain
+langchain-community
+langchain-google-genai
+google-generativeai
+faiss-cpu
+tiktoken
+python-dotenv
+transformers
+sentence-transformers
 
 
 
